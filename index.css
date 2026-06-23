@@ -1,0 +1,300 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+/* Navbar */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:black;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#ff4500;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+}
+
+.nav-links li{
+    margin:0 15px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.join-btn{
+    background:#ff4500;
+    color:white;
+    padding:10px 20px;
+    border-radius:5px;
+    text-decoration:none;
+}
+
+/* Hero */
+.hero{
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:url("gym.jpg") center/cover;
+}
+
+.hero-content h1{
+    font-size:60px;
+}
+
+.hero-content p{
+    margin:20px 0;
+    font-size:20px;
+}
+
+.hero-content button{
+    padding:12px 30px;
+    border:none;
+    background:#ff4500;
+    color:white;
+    cursor:pointer;
+    font-size:18px;
+}
+
+/* Sections */
+section h1{
+    padding:80px 10%;
+    color: #4aa138;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+/* Services */
+.service-container{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:300px;
+    background:#222;
+    padding:30px;
+    text-align:center;
+    border-radius:10px;
+}
+
+.card i{
+    font-size:40px;
+    color:#ff4500;
+    margin-bottom:15px;
+}
+
+/* Membership */
+.plans{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.plan{
+    width:280px;
+    background:#222;
+    text-align:center;
+    padding:30px;
+    border-radius:10px;
+}
+
+.plan button{
+    margin-top:15px;
+    padding:10px 20px;
+    background:#ff4500;
+    color:white;
+    border:none;
+}
+
+/* BMI */
+.bmi{
+    text-align:center;
+}
+
+.bmi input{
+    width:250px;
+    padding:12px;
+    margin:10px;
+}
+
+.bmi button{
+    padding:12px 25px;
+    background:#ff4500;
+    border:none;
+    color:white;
+}
+
+/* Contact */
+.contact form{
+    display:flex;
+    flex-direction:column;
+    max-width:500px;
+    margin:auto;
+}
+
+.contact input,
+.contact textarea{
+    margin:10px 0;
+    padding:12px;
+}
+
+.contact button{
+    background:#ff4500;
+    color:white;
+    border:none;
+    padding:12px;
+}
+.hero{
+    background-image: url("background1.jpg")
+}
+
+/* Footer */
+footer{
+    background:black;
+    text-align:center;
+    padding:20px;
+}
+
+/* Mobile Responsive */
+@media(max-width:1024px){
+
+    .navbar{
+        flex-direction:column;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        margin:15px 0;
+    }
+
+    .nav-links li{
+        margin:10px 0;
+    }
+
+    .hero-content h1{
+        font-size:38px;
+    }
+
+    .hero-content p{
+        font-size:16px;
+    }
+}
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        margin:15px 0;
+    }
+
+    .nav-links li{
+        margin:10px 0;
+    }
+
+    .hero-content h1{
+        font-size:38px;
+    }
+
+    .hero-content p{
+        font-size:16px;
+    }
+}
+@media(max-width:425px){
+
+    .navbar{
+        flex-direction:column;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        margin:15px 0;
+    }
+
+    .nav-links li{
+        margin:10px 0;
+    }
+
+    .hero-content h1{
+        font-size:38px;
+    }
+
+    .hero-content p{
+        font-size:16px;
+    }
+}
+@media(max-width:375px){
+
+    .navbar{
+        flex-direction:column;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        margin:15px 0;
+    }
+
+    .nav-links li{
+        margin:10px 0;
+    }
+
+    .hero-content h1{
+        font-size:38px;
+    }
+
+    .hero-content p{
+        font-size:16px;
+    }
+}
+@media(max-width:320px){
+
+    .navbar{
+        flex-direction:column;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        margin:15px 0;
+    }
+
+    .nav-links li{
+        margin:10px 0;
+    }
+
+    .hero-content h1{
+        font-size:38px;
+    }
+
+    .hero-content p{
+        font-size:16px;
+    }
+}

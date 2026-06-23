@@ -1,0 +1,61 @@
+function calculateBMI(){
+
+    let weight =
+    document.getElementById("weight").value;
+
+    let height =
+    document.getElementById("height").value;
+
+    height = height / 100;
+
+    let bmi =
+    weight / (height * height);
+
+    let result =
+    document.getElementById("result");
+
+    if(weight === "" || height === ""){
+        result.innerHTML =
+        "Please enter valid values";
+        return;
+    }
+
+    result.innerHTML =
+    "Your BMI is : " + bmi.toFixed(2);
+}
+const form = document.getElementById('form');
+const submitBtn = form.querySelector('button[type="submit"]');
+
+form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const formData = new FormData(form);
+    formData.append("access_key", "c6873ca8-1e22-4b4a-ab5b-eda8605ef309");
+
+    const originalText = submitBtn.textContent;
+
+    submitBtn.textContent = "Sending...";
+    submitBtn.disabled = true;
+
+    try {
+        const response = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            body: formData
+        });
+
+        const data = await response.json();
+
+        if (response.ok) {
+            alert("Success! Your message has been sent.");
+            form.reset();
+        } else {
+            alert("Error: " + data.message);
+        }
+
+    } catch (error) {
+        alert("Something went wrong. Please try again.");
+    } finally {
+        submitBtn.textContent = originalText;
+        submitBtn.disabled = false;
+    }
+});
